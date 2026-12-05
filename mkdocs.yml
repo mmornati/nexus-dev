@@ -119,3 +119,7 @@ extra:
       link: https://github.com/mmornati
     - icon: fontawesome/brands/linkedin
       link: https://www.linkedin.com/in/mmornati
+
+# Page views, counted without cookies on the author's server (see assets/hit.js).
+extra_javascript:
+  - assets/hit.js
